@@ -1,16 +1,21 @@
-## Hi there 👋
+# Matheus Duarte Benedito
 
-<!--
-**MatheusDBenedito/MatheusDBenedito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior QA Automation Engineer (SDET)** — Curitiba, PR, Brasil
 
-Here are some ideas to get you started:
+Trabalho com qualidade de software desde 2017, com foco em automação de testes web e de API para sistemas financeiros de grande porte. Construo e mantenho suítes automatizadas integradas a pipelines de CI/CD, com testes funcionais, de regressão e de integração.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+
+- **Automação:** Cypress · Selenium + Java · TestNG
+- **Testes de API:** Postman
+- **CI/CD e execução:** Azure DevOps · BrowserStack · Git
+- **Práticas:** Shift-Left · estratégia e planos de teste · gestão de defeitos
+
+### Projetos
+
+- **[myBudget](https://github.com/MatheusDBenedito/mybudget)** — aplicação de finanças pessoais (Next.js, NestJS, Prisma e PostgreSQL).
+- **[appMoneyTravel](https://github.com/MatheusDBenedito/appMoneyTravel)** — controle de gastos de viagem (React, TypeScript, Vite e Supabase).
+
+### Contato
+
+- LinkedIn: https://www.linkedin.com/in/matheusduartebenedito/
